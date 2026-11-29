@@ -1,5 +1,4 @@
 {
-  "debugify.name": "Debugify",
   "debugify.basic": "Sửa lỗi cơ bản",
   "debugify.gameplay": "Sửa lỗi trò chơi",
   "debugify.gameplay.warning": "CẢNH BÁO: Danh mục này chứa các bản sửa lỗi có thể là một lợi thế không công bằng!",
@@ -11,10 +10,6 @@
   "debugify.error.os": "%s chỉ áp dụng cho %s",
   "debugify.error.mixin_error": "Không tải được %s, hãy kiểm tra nhật ký để biết thêm thông tin.",
   "debugify.error.mixin_error.text": "Bị lỗi",
-  "debugify.os.windows": "Windows",
-  "debugify.os.macos": "macOS",
-  "debugify.os.linux": "Linux",
-  "debugify.os.solaris": "Solaris",
   "debugify.misc": "Khác",
   "debugify.misc.default_disabled": "Mặc định là Vô hiệu hóa",
   "debugify.misc.default_disabled.description": "Các bản sửa lỗi mới mặc định bị vô hiệu hóa thay vì được bật.",
@@ -24,13 +19,11 @@
   "debugify.env.server.desc": "Các bản sửa lỗi áp dụng cho cả máy khách và máy chủ cũng như mã chung giữa chúng.",
   "debugify.no_yacl.title": "YetAnotherConfigLib chưa được cài đặt!",
   "debugify.no_yacl.description": "Để định cấu hình Debugify bằng GUI, bạn phải cài đặt %s, đây là thư viện được sử dụng để cung cấp chức năng này. Nếu không, bạn có thể định cấu hình bằng cách sử dụng tệp JSON được lưu trữ tại '%s'.",
-
   "debugify.mc_237493.header": "Đo từ xa bị vô hiệu hóa bởi Debugify",
   "debugify.mc_237493.line": "Bạn đã chọn '%s' trên tùy chọn đo từ xa, vì vậy Debugify đang ngăn mọi kết nối với các dịch vụ đo từ xa từ Mojang. Điều này được cung cấp bởi Debugify để sửa lỗi MC-237493.",
   "debugify.mc_237493.tooltip.off": "'%s' vô hiệu hóa hoàn toàn mọi kết nối với các dịch vụ đo từ xa của Mojang. (Debugify MC-237493)",
   "debugify.mc_237493.tooltip.minimal": "'%s' chỉ bao gồm thông tin mà Mojang cho là cần thiết.",
   "debugify.mc_237493.tooltip.all": "'%s' bao gồm tất cả phép đo từ xa tối thiểu và tùy chọn.",
-
   "debugify.fix_explanation.mc-55347": "Xóa tiêu đề khi ngắt kết nối.",
   "debugify.fix_explanation.mc-79545": "Kẹp mức kinh nghiệm vào giới hạn số nguyên chỉ khi kết xuất.",
   "debugify.fix_explanation.mc-93384": "Thêm chiều cao mắt vào vị trí xuất hiện hạt.",
@@ -44,10 +37,8 @@
   "debugify.fix_effect.mc-159163": "Điều này sẽ ngăn máy khách đồng bộ hóa dữ liệu tư thế với máy chủ và hoàn toàn sử dụng máy khách để quyết định tư thế.",
   "debugify.fix_explanation.mc-162253": "Dừng cập nhật ánh sáng máy khách khi vào một đoạn khúc.",
   "debugify.fix_explanation.mc-165381": "Hủy hủy khối khi máy khách đánh rơi vật phẩm",
-  "debugify.fix_explanation.mc_176559": "Không xem xét độ bền của vật phẩm khi so sánh sự thay đổi trong vật phẩm khi kiểm tra xem có nên đặt lại việc phá vỡ khối hay không.",
   "debugify.fix_explanation.mc-197260": "Ghi đè mức ánh sáng được truyền cho trình kết xuất giá đỡ áo giáp với tối đa: khối bên dưới giá đỡ áo giáp, đáy giá đỡ áo giáp, đỉnh giá đỡ áo giáp và khối bên trên giá đỡ áo giáp.",
   "debugify.fix_explanation.mc-237493": "Thêm một tùy chọn trong menu đo từ xa để tắt hoàn toàn phép đo từ xa. Đo từ xa bị vô hiệu hóa bằng cách ghi đè tất cả các sự kiện đo từ xa gửi đi thành một sự kiện đo từ xa trống, không được gửi.",
-
   "debugify.fix_explanation.mc-2025": "Do sự không chính xác của dấu phẩy động, đôi khi hộp sát thương của các thực thể cuối cùng nhỏ hơn một chút so với mong muốn. Sau đó, nếu điều này xảy ra trước khi các thực thể bị đẩy vào nhau, chúng sẽ giao nhau với bức tường. Sau đó, khi AABB được tính toán lại trên đoạn tải, chúng sẽ được xác định là bên trong tường, nơi chúng được đẩy. Bản sửa lỗi này chỉ cần ghi thẻ 'AABB' vào dữ liệu NBT của thực thể với kích thước hộp đánh chính xác kép, sau đó được tải lại.",
   "debugify.fix_effect.mc-2025": "Khắc phục sự cố này có nghĩa là tải Debugify lần đầu tiên sẽ không khắc phục được sự cố cho đến khi các khối được lưu và tải bằng Debugify.",
   "debugify.fix_explanation.mc-7569": "Nối thêm một dòng mới vào cuối mỗi thông báo hệ thống.",
