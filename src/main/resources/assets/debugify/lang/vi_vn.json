@@ -75,3 +75,4 @@
   "debugify.fix_explanation.mc-206922": "Các vật phẩm có tuổi đời dưới 9 tick không bị loại bỏ khỏi sét đánh.",
   "debugify.fix_explanation.mc-215530": "Đặt lại thời gian đóng băng khi người chơi thay đổi thành chế độ khán giả.",
   "debugify.fix_explanation.mc-224729": "Luôn lưu ProtoChunks ngay cả khi vị từ lưu đoạn mã trả về sai."
+}
