@@ -194,6 +194,9 @@ publishMods {
         projectId = providers.gradleProperty("modrinth.id")
         minecraftVersions.addAll(supportedMinecraftVersions)
         announcementTitle = "Download from Modrinth"
+        dependencies {
+            required = listOf("fabric-api")
+        }
     }
 
     curseforge {
