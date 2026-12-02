@@ -37,6 +37,8 @@
     "basic.mc242809.ManageServerScreenMixin",
     "basic.mc251068.WorldListEntryMixin",
     "basic.mc251068.WorldSelectionListMixin",
+    "basic.mc263293.LocalPlayerMixin",
+    "basic.mc263293.ToggleKeyMappingMixin",
     "basic.mc267376.CameraMixin",
     "basic.mc268420.HudMixin",
     "basic.mc280220.DolphinCarryingItemLayerMixin",
