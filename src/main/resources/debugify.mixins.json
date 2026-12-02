@@ -54,6 +54,8 @@
     "basic.mc268617.FileUtilMixin",
     "basic.mc271899.StructureTemplateMixin",
     "basic.mc272431.EnderDragonMixin",
+    "basic.mc297196.ServerChunkCacheMixin",
+    "basic.mc297196.ServerLevelMixin",
     "basic.mc297837.WaypointTransmitterMixin",
     "basic.mc30391.LivingEntityMixin",
     "basic.mc7569.RconConsoleSourceMixin",
