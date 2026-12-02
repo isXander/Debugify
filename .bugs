@@ -39,7 +39,7 @@ patched 217716 client basic
 patched 231097 client gameplay
 patched 237493 client basic
 patched 242809 client basic
-previous 259512 26.3-snapshot-8
+patched 263293 client basic
 patched 267376 client basic
 patched 268420 client basic
 patched 280220 client basic
@@ -61,13 +61,14 @@ patched 119754 server basic
 patched 121706 server basic
 patched 121903 server basic
 patched 123450 server basic
-previous 129909 25w46a
 patched 132878 server basic
 patched 134110 server basic
 patched 136249 server gameplay
 patched 139041 server basic
 patched 147659 server basic
+patched 153010 server basic
 patched 155509 server basic
+patched 158900 server basic
 previous 159283 26.3-snapshot-6
 patched 160095 server basic
 patched 170462 server basic
@@ -79,7 +80,6 @@ patched 187100 server basic
 patched 200418 server basic
 patched 201374 server basic
 patched 202637 server basic
-previous 206705 25w46a
 patched 206922 server basic
 patched 214147 server basic
 patched 215530 server basic
@@ -93,19 +93,14 @@ patched 231743 server basic
 patched 232869 server basic
 patched 245394 server basic
 patched 251068 server basic
+patched 263999 server basic
+patched 264285 server basic
+patched 264979 server basic
 patched 267125 server basic
 patched 268617 server basic
 patched 271899 server basic
 patched 272431 server basic
 previous 298066 26.3-snapshot-4
-patched 263999 server basic
-patched 153010 server basic
-previous 44654 26.3-snapshot-8
-patched 264979 server basic
-patched 264285 server basic
-patched 131562 server basic
-patched 133218 server basic
-patched 158900 server basic
 
 previous 2025 17w47a
 previous 53312 22w17a
