@@ -24,13 +24,11 @@
   "debugify.env.server.desc": "Fixes that apply to both the client and the server, and common code between them.",
   "debugify.no_yacl.title": "YetAnotherConfigLib not installed!",
   "debugify.no_yacl.description": "To configure Debugify using a GUI, you must install %s, this is the library used to make this functionality available. Otherwise, you can configure using the JSON file stored at '%s'.",
-
   "debugify.mc_237493.header": "Telemetry Disabled By Debugify",
   "debugify.mc_237493.line": "You chose '%s' on the telemetry option, so Debugify is preventing any connection with telemetry services from Mojang. This is provided by Debugify for fix MC-237493.",
   "debugify.mc_237493.tooltip.off": "'%s' completely disables any connection to Mojang telemetry services. (Debugify MC-237493)",
   "debugify.mc_237493.tooltip.minimal": "'%s' includes only the information Mojang deems required.",
   "debugify.mc_237493.tooltip.all": "'%s' includes all of minimal and option telemetry.",
-
   "debugify.fix_explanation.mc-46503": "Clears shader effects on respawn.",
   "debugify.fix_explanation.mc-55347": "Clears titles on disconnect.",
   "debugify.fix_explanation.mc-61489": "Disabled by default because some players or mods might prefer the original book GUI position.",
@@ -55,7 +53,6 @@
   "debugify.fix_explanation.mc-237493": "Adds an option in the telemetry menu to completely disable telemetry. Telemetry is disabled by overriding all outgoing telemetry events to be an empty telemetry event, which is not sent.",
   "debugify.fix_explanation.mc-231097": "When dropping an item, the client will send a \"release using item\" packet, if the player is currently using an item.",
   "debugify.fix_effect.mc-231097": "This can cause very strict anti-cheats, such as Anti-Gaming-Chair, to flag \"invalid packet order\", which may result in a ban.",
-
   "debugify.fix_explanation.mc-2025": "Due to floating point inaccuracies, sometimes the hitbox of entities end up being slightly smaller than desired. Then, if this happens before the entities are pushed against each-other, they will intersect with the wall. Then, when the AABB is recalculated on chunk load, they will be determined as inside the wall, where they are then pushed. This fix simply writes an 'AABB' tag to entity NBT data with double-precision hitbox sizes which then get loaded back in.",
   "debugify.fix_effect.mc-2025": "This fix means loading Debugify for the first time will not fix the issue until the chunks are saved and loaded with Debugify.",
   "debugify.fix_explanation.mc-7569": "Appends a new line to the end of every system message.",
@@ -96,5 +93,6 @@
   "debugify.fix_effect.mc-272431": "Prevents zero and one-cycling the dragon as the dragon will no longer slowly perch on the end fountain or above travel nodes.",
   "debugify.fix_explanation.mc-297837": "Only use horizontal distance when calculating which waypoint transmitter to use, since large distances use azimuthal distance, which guesses pitch via horizon angle.",
   "debugify.fix_effect.mc-297837": "This allows clients to get exact position of players even when they are far away, but only vertically.",
-  "debugify.fix_explanation.mc-299115": "The owner's reference is converted to an entity on deflection. This conversion fails if the owner is offline."
+  "debugify.fix_explanation.mc-299115": "The owner's reference is converted to an entity on deflection. This conversion fails if the owner is offline.",
+  "debugify.fix_explanation.mc-207091": "Re-compresses saved PNG screenshots without changing their dimensions or pixel data. Disabled by default."
 }
