@@ -54,7 +54,11 @@
     "basic.mc80859.AbstractContainerScreenMixin",
     "basic.mc90683.ClientPacketListenerMixin",
     "basic.mc93384.LivingEntityMixin",
-    "gameplay.mc159163.ClientPacketListenerMixin"
+    "gameplay.mc159163.ClientPacketListenerMixin",
+    "basic.mc238293.AvatarRendererMixin",
+    "basic.mc238293.IsUsingItemMixin",
+    "basic.mc238293.LivingEntityMixin",
+    "basic.mc238293.LocalPlayerMixin"
   ],
   "mixins": [
     "basic.mc118740.PlayerMixin",
