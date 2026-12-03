@@ -68,6 +68,7 @@ patched 136249 server gameplay
 patched 139041 server basic
 patched 147659 server basic
 patched 155509 server basic
+previous 159283 26.3-snapshot-6
 patched 160095 server basic
 patched 170462 server basic
 patched 176806 server basic
@@ -92,6 +93,10 @@ patched 231743 server basic
 patched 232869 server basic
 patched 245394 server basic
 patched 251068 server basic
+patched 267125 server basic
+patched 268617 server basic
+patched 271899 server basic
+patched 272431 server basic
 previous 298066 26.3-snapshot-4
 patched 263999 server basic
 patched 153010 server basic
@@ -101,6 +106,7 @@ patched 264285 server basic
 patched 131562 server basic
 patched 133218 server basic
 patched 158900 server basic
+patched 264204 server basic
 
 previous 2025 17w47a
 previous 53312 22w17a
@@ -145,4 +151,3 @@ previous 22882 25w41a
 previous 199467 25w45a
 previous 219981 26.1-snapshot-1
 previous 123605 26.1-snapshot-6
-patched 264204 server basic
