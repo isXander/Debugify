@@ -48,6 +48,7 @@
     "basic.mc232869.StriderMixin",
     "basic.mc245394.RaidMixin",
     "basic.mc263999.BreakDoorGoalMixin",
+    "basic.mc264204.LivingEntityMixin",
     "basic.mc264285.CreeperMixin",
     "basic.mc264979.SettingsMixin",
     "basic.mc267125.PlayerListMixin",
