@@ -86,6 +86,7 @@ val modManifest = manifests.fabricModJson {
             Ampflower's 2x2 Surrounded Saplings Fix - Code used licensed under Zlib
             NoahvdAa's Thorium - Code used licensed under LGPLv3
             Moulberry's MoulberryTweaks - Code used licensed under MIT
+            dima-dencep's RRLS - MC-305207 reload-overlay adaptation, licensed under OSL-3.0
 		""".trimIndent()
 	}
 	authors.add("isXander")
@@ -163,10 +164,13 @@ manifests.fabricModJson(sourceSets["gametest"]) {
     from(gametestManifest)
 }
 
-// Add LICENSE to the jars
+// Include the project license and the license for adapted RRLS code in jars.
 tasks.withType<Jar>().configureEach {
     from(rootProject.file("LICENSE")) {
         into("META-INF")
+    }
+    from(rootProject.file("LICENSES/OSL-3.0.txt")) {
+        into("META-INF/licenses")
     }
 }
 
@@ -182,7 +186,7 @@ publishMods {
     val projectVersion = project.version.toString()
 
     displayName = providers.gradleProperty("mod.name").map { "$it $projectVersion" }
-    version = project.version.toString()
+    version = projectVersion
     modLoaders.addAll("fabric")
     type = STABLE
 

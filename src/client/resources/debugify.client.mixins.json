@@ -42,6 +42,7 @@
     "basic.mc280220.DolphinCarryingItemLayerMixin",
     "basic.mc298225.CameraMixin",
     "basic.mc298558.AtmosphericFogEnvironmentMixin",
+    "basic.mc305207.GuiMixin",
     "basic.mc35361.MinecraftMixin",
     "basic.mc4490.FishingHookRendererMixin",
     "basic.mc46737.GameRendererMixin",
