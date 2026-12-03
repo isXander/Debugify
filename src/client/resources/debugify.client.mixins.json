@@ -54,12 +54,18 @@
     "basic.mc80859.AbstractContainerScreenMixin",
     "basic.mc90683.ClientPacketListenerMixin",
     "basic.mc93384.LivingEntityMixin",
-    "gameplay.mc159163.ClientPacketListenerMixin"
+    "gameplay.mc159163.ClientPacketListenerMixin",
+    "basic.mc256850.BlockStateBaseMixin",
+    "basic.mc263293.LocalPlayerMixin",
+    "basic.mc263293.ToggleKeyMappingMixin",
+    "basic.mc301281.ToggleKeyMappingMixin",
+    "basic.mc301281.KeyMappingMixin"
   ],
   "mixins": [
     "basic.mc118740.PlayerMixin",
     "basic.mc176559.ItemStackAccessor",
     "basic.mc188359.CakeBlockMixin",
-    "basic.mc188359.ConsumableMixin"
+    "basic.mc188359.ConsumableMixin",
+    "basic.mc301281.KeyMappingAccessor"
   ]
 }
