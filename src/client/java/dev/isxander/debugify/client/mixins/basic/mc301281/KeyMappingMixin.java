@@ -18,6 +18,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
+@BugFix(id = "MC-301281", category = FixCategory.BASIC, env = BugFix.Env.CLIENT, description = "Restore mouse button states after closing screens")
 @Mixin(KeyMapping.class)
 public abstract class KeyMappingMixin {
     @Shadow
