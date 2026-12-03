@@ -57,6 +57,7 @@
     "gameplay.mc159163.ClientPacketListenerMixin",
     "basic.mc256850.BlockStateBaseMixin",
     "basic.mc263293.LocalPlayerMixin",
+    "basic.mc263293.ToggleKeyMappingMixin",
     "basic.mc301281.ToggleKeyMappingMixin",
     "basic.mc301281.KeyMappingMixin"
   ],
