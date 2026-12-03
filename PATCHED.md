@@ -29,6 +29,7 @@
  | Basic | [MC-122627](https://mojira.dev/MC-122627) | Tab suggestion box has missing padding on right side | No |
  | Basic | [MC-127970](https://mojira.dev/MC-127970) | Using Riptide on a trident with an item in your off-hand causes visual glitch with said item | No |
  | Basic | [MC-143474](https://mojira.dev/MC-143474) | Respawning causes your hotbar to reset to the first space | No |
+ | Basic | [MC-157252](https://mojira.dev/MC-157252) | Crosshair is not centered on the screen | No |
  | Gameplay | [MC-159163](https://mojira.dev/MC-159163) | Quickly pressing the sneak key causes the sneak animation to play twice | No |
  | Basic | [MC-165306](https://mojira.dev/MC-165306) | Beacon beams are transparent from the inside | No |
  | Basic | [MC-165381](https://mojira.dev/MC-165381) | Block breaking can be delayed by dropping/throwing the tool while breaking a block | No |
