@@ -32,7 +32,7 @@ public abstract class FishingHookMixin extends Projectile {
 			method = "pullEntity",
 			at = @At(
 					value = "INVOKE",
-					target = "Lnet/minecraft/world/entity/Entity;setDeltaMovement(Lnet/minecraft/world/phys/Vec3;)V"
+					target = "Lnet/minecraft/world/entity/Entity;addDeltaMovement(Lnet/minecraft/world/phys/Vec3;)V"
 			)
 	)
 	private void onPullEntity(Entity entity, CallbackInfo ci) {

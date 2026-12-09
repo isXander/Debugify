@@ -71,7 +71,7 @@ public class MixinPlugin implements IMixinConfigPlugin {
 			return false;
 		}
 
-		return Debugify.CONFIG.isBugFixEnabled(bugFix);
+		return DebugifyDebugFlags.FORCE_ALL_FIXES || Debugify.CONFIG.isBugFixEnabled(bugFix);
 	}
 
 	@Override
