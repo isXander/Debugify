@@ -10,6 +10,7 @@
     "minVersion": "0.5.3"
   },
   "client": [
+    "basic.mc207091.NativeImageMixin",
     "basic.mc105068.LivingEntityMixin",
     "basic.mc115092.SquidRendererMixin",
     "basic.mc116379.FishingHookRendererMixin",
