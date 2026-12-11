@@ -52,9 +52,7 @@
     "basic.mc61489.BookEditScreenMixin",
     "basic.mc61489.BookViewScreenMixin",
     "basic.mc79545.ExperienceBarMixin",
-    "basic.mc80859.AbstractContainerScreenMixin",
     "basic.mc90683.ClientPacketListenerMixin",
-    "basic.mc93384.LivingEntityMixin",
     "gameplay.mc159163.ClientPacketListenerMixin"
   ],
   "mixins": [

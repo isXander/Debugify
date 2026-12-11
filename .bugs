@@ -12,9 +12,9 @@ patched 57057 client basic
 previous 59810 26.3-snapshot-9
 patched 61489 client basic
 patched 79545 client basic
-patched 80859 client basic
+previous 80859 26.4-snapshot-7
 patched 90683 client basic
-patched 93384 client basic
+previous 93384 26.4-snapshot-9
 patched 105068 client basic
 patched 115092 client basic
 patched 116379 client basic
@@ -79,7 +79,7 @@ patched 183990 server basic
 patched 187100 server basic
 patched 200418 server basic
 patched 201374 server basic
-patched 202637 server basic
+previous 202637 26.4
 previous 206705 25w46a
 patched 206922 server basic
 patched 214147 server basic
@@ -96,8 +96,8 @@ patched 245394 server basic
 patched 251068 server basic
 patched 267125 server basic
 patched 268617 server basic
-patched 271899 server basic
-patched 272431 server basic
+previous 271899 26.4-snapshot-2
+previous 272431 26.4-snapshot-8
 previous 298066 26.3-snapshot-4
 patched 263999 server basic
 patched 153010 server basic
