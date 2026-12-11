@@ -10,7 +10,6 @@ import dev.isxander.debugify.client.helpers.mc118740.LocalPlayerDuck;
 import dev.isxander.debugify.fixes.BugFix;
 import dev.isxander.debugify.fixes.FixCategory;
 import net.minecraft.client.player.LocalPlayer;
-import net.minecraft.util.Mth;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 import org.spongepowered.asm.mixin.Mixin;
@@ -33,7 +32,7 @@ public abstract class LocalPlayerMixin extends Player implements LocalPlayerDuck
 
 	@Override
 	public float debugify$getVisualAttackStrengthScale(float partialTick) {
-		return Mth.clamp(((float)this.visualAttackStrengthTicker + partialTick) / this.getCurrentItemAttackStrengthDelay(), 0.0F, 1.0F);
+		return Math.clamp(((float)this.visualAttackStrengthTicker + partialTick) / this.getCurrentItemAttackStrengthDelay(), 0.0F, 1.0F);
 	}
 
 	@Override
