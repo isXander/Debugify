@@ -16,6 +16,7 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.component.Consumable;
 import net.minecraft.world.level.Level;
+import java.util.Optional;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
@@ -28,7 +29,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 public class ConsumableMixin {
 	@Shadow
 	@Final
-	private Holder<SoundEvent> sound;
+	private Optional<Holder<SoundEvent>> sound;
 
 	@Inject(
 			method = "onConsume",
@@ -38,7 +39,7 @@ public class ConsumableMixin {
 			)
 	)
 	private void addBurpSound(Level level, LivingEntity user, ItemStack stack, CallbackInfoReturnable<ItemStack> cir) {
-		if (this.sound.is(SoundEvents.GENERIC_DRINK) && user.isAlwaysTicking()) {
+		if (this.sound.filter(s -> s.is(SoundEvents.GENERIC_DRINK)).isPresent() && user.isAlwaysTicking()) {
 			level.playLocalSound(user.getX(), user.getY(), user.getZ(), SoundEvents.PLAYER_BURP, SoundSource.PLAYERS, 0.5F, Mth.randomBetween(user.getRandom(), 0.9F, 1.0F), false);
 		}
 	}

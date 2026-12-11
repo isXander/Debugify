@@ -2,20 +2,14 @@
 
 ## Changes
 
-Update to 26.3
+Update to 26.4
 
 ## Removed fixes
 
 These bugs have been fixed by Mojang and no longer need patching:
 
-- [MC-44654](https://mojira.dev/MC-44654) - Some entities don't update position to the client when teleported
-- [MC-59810](https://mojira.dev/MC-59810) - Cannot break blocks while sprinting on macOS
-- [MC-81773](https://mojira.dev/MC-81773) - Bows, crossbows, and tridents drawn in survival/creative/adventure mode can be released in spectator mode
-- [MC-122477](https://mojira.dev/MC-122477) - Opening chat sometimes writes the character of the key used to open it
-- [MC-129909](https://mojira.dev/MC-129909) - Players in spectator mode continue to consume foods and liquids shortly after switching game modes
-- [MC-159283](https://mojira.dev/MC-159283) - Terrain generation fails in progressively shrinking rings centred on the world origin
-- [MC-206540](https://mojira.dev/MC-206540) - Increased input delay when riding an entity
-- [MC-206705](https://mojira.dev/MC-206705) - Spyglasses stay in use in spectator mode
-- [MC-227008](https://mojira.dev/MC-227008) - Endermen constantly try to teleport when riding a vehicle under daylight
-- [MC-259512](https://mojira.dev/MC-259512) - Horizontal camera rotation lags when riding
-- [MC-298066](https://mojira.dev/MC-298066) - Directly entering a bed from a mount places the player in the wrong place
+- [MC-80859](https://mojira.dev/MC-80859) - Starting to drag item stacks over other compatible stacks makes the latter invisible until appearance change (stack size increases)
+- [MC-93384](https://mojira.dev/MC-93384) - Bubbles appear at the feet of drowning mobs
+- [MC-202637](https://mojira.dev/MC-202637) - Last sound clip of eating will still play when Players volume is set to 0%
+- [MC-271899](https://mojira.dev/MC-271899) - StructureTemplate Palette's caches are not thread safe
+- [MC-272431](https://mojira.dev/MC-272431) - Ender Dragon incorrect vertical velocity causes erratic behavior
