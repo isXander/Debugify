@@ -51,11 +51,10 @@ public class BreakDoorGoalMixin extends DoorInteractGoal {
 	}
 
 	// Use the stored block state for the level event
-	@Definition(id = "levelEvent", method = "Lnet/minecraft/world/level/Level;levelEvent(ILnet/minecraft/core/BlockPos;I)V")
-	@Definition(id = "getId", method = "Lnet/minecraft/world/level/block/Block;getId(Lnet/minecraft/world/level/block/state/BlockState;)I")
+	@Definition(id = "playParticlesAndSoundDestroyBlock", method = "Lnet/minecraft/world/level/block/LevelEvent;playParticlesAndSoundDestroyBlock(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)V")
 	@Definition(id = "getBlockState", method = "Lnet/minecraft/world/level/Level;getBlockState(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/level/block/state/BlockState;")
 	@Definition(id = "doorPos", field = "Lnet/minecraft/world/entity/ai/goal/BreakDoorGoal;doorPos:Lnet/minecraft/core/BlockPos;")
-	@Expression("?.levelEvent(2001, ?, getId(@(?.getBlockState(?.doorPos))))")
+	@Expression("playParticlesAndSoundDestroyBlock(?, ?, ?, @(?.getBlockState(?.doorPos)))")
 	@WrapOperation(method = "tick", at = @At("MIXINEXTRAS:EXPRESSION"))
 	private BlockState injectCorrectBlockState(
 			Level instance, BlockPos pos, Operation<BlockState> original,
