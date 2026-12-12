@@ -9,7 +9,6 @@ import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import dev.isxander.debugify.fixes.BugFix;
 import dev.isxander.debugify.fixes.FixCategory;
 import net.minecraft.client.gui.contextualbar.ExperienceBar;
-import net.minecraft.util.Mth;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 
@@ -22,6 +21,6 @@ public class ExperienceBarMixin {
 	 */
 	@ModifyExpressionValue(method = "extractBackground", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/player/LocalPlayer;getXpNeededForNextLevel()I"))
 	private int getNextLevelExperience(int nextLevelExperience) {
-		return Mth.clamp(nextLevelExperience, 0, Integer.MAX_VALUE);
+		return Math.clamp(nextLevelExperience, 0, Integer.MAX_VALUE);
 	}
 }

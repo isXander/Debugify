@@ -51,15 +51,12 @@
     "basic.mc61489.BookEditScreenMixin",
     "basic.mc61489.BookViewScreenMixin",
     "basic.mc79545.ExperienceBarMixin",
-    "basic.mc80859.AbstractContainerScreenMixin",
     "basic.mc90683.ClientPacketListenerMixin",
-    "basic.mc93384.LivingEntityMixin",
     "gameplay.mc159163.ClientPacketListenerMixin",
     "basic.mc256850.BlockStateBaseMixin",
     "basic.mc263293.LocalPlayerMixin",
     "basic.mc263293.ToggleKeyMappingMixin",
-    "basic.mc301281.ToggleKeyMappingMixin",
-    "basic.mc301281.KeyMappingMixin"
+    "basic.mc301281.ToggleKeyMappingMixin"
   ],
   "mixins": [
     "basic.mc118740.PlayerMixin",
