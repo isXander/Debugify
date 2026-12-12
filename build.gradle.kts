@@ -22,7 +22,7 @@ plugins {
 val minecraftVersion = libs.versions.minecraft.get()
 
 group = "dev.isxander"
-version = "26.3.0.0"
+version = "26.4.0.0"
 base.archivesName = "debugify"
 
 java {
@@ -70,7 +70,7 @@ dependencies {
 
 val bugsList = bugs.parseBugs(providers.fileContents(rootProject.layout.projectDirectory.file(".bugs")).asText)
 
-val minecraftVersionRange = "[26.3]"
+val minecraftVersionRange = "[26.4]"
 val supportedMinecraftVersions = manifests.minecraftReleasesMatching(minecraftVersionRange)
 
 val modManifest = manifests.fabricModJson {
@@ -161,6 +161,32 @@ fabricApi {
 
 manifests.fabricModJson(sourceSets["gametest"]) {
     from(gametestManifest)
+}
+
+// Unit tests run under fabric-loader-junit, which boots Knot with Debugify's mixin configs
+sourceSets.test {
+    compileClasspath += sourceSets["client"].output
+    runtimeClasspath += sourceSets["client"].output
+}
+configurations.testCompileClasspath { extendsFrom(configurations["clientCompileClasspath"]) }
+configurations.testRuntimeClasspath { extendsFrom(configurations["clientRuntimeClasspath"]) }
+
+dependencies {
+    testImplementation(libs.fabric.loader.junit)
+}
+
+tasks.test {
+    useJUnitPlatform()
+
+    val testRunDir = layout.buildDirectory.dir("junit-run")
+    workingDir = testRunDir.get().asFile
+    doFirst { testRunDir.get().asFile.mkdirs() }
+
+    // MixinApplyTest applies every fix, whatever the config or OS
+    systemProperty("debugify.forceAllFixes", "true")
+    systemProperty("debugify.forceMacFixes", "true")
+    systemProperty("debugify.forceLinuxFixes", "true")
+    systemProperty("debugify.forceWindowsFixes", "true")
 }
 
 // Add LICENSE to the jars
