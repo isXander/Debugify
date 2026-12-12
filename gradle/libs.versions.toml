@@ -1,5 +1,5 @@
 [versions]
-fabric_loom = "1.17.12"
+fabric_loom = "1.19.7"
 modstitch_manifests = "0.1.3"
 modstitch_modrepos = "0.1.2"
 modstitch_accessx = "0.1.1"
@@ -7,15 +7,16 @@ mod_publish_plugin = "2.0.1"
 central_portal_publishing = "0.1.8"
 spotless = "8.6.0"
 
-minecraft = "26.3"
-fabric_loader = "0.19.5"
-fabric_api = "0.161.0+26.3"
-mod_menu = "21.0.0-beta.1"
-yet_another_config_lib = "3.9.7+26.3-fabric"
+minecraft = "26.4"
+fabric_loader = "0.20.1"
+fabric_api = "0.169.2+26.4"
+mod_menu = "22.0.0-beta.2"
+yet_another_config_lib = "3.9.12+26.4-fabric"
 
 [libraries]
 minecraft = { module = "com.mojang:minecraft", version.ref = "minecraft" }
 fabric_loader = { module = "net.fabricmc:fabric-loader", version.ref = "fabric_loader" }
+fabric_loader_junit = { module = "net.fabricmc:fabric-loader-junit", version.ref = "fabric_loader" }
 
 fabric_api = { module = "net.fabricmc.fabric-api:fabric-api", version.ref = "fabric_api" }
 mod_menu = { module = "com.terraformersmc:modmenu", version.ref = "mod_menu" }
