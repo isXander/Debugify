@@ -51,7 +51,11 @@
     "basic.mc61489.BookViewScreenMixin",
     "basic.mc79545.ExperienceBarMixin",
     "basic.mc90683.ClientPacketListenerMixin",
-    "gameplay.mc159163.ClientPacketListenerMixin"
+    "gameplay.mc159163.ClientPacketListenerMixin",
+    "basic.mc238293.AvatarRendererMixin",
+    "basic.mc238293.IsUsingItemMixin",
+    "basic.mc238293.LivingEntityMixin",
+    "basic.mc238293.LocalPlayerMixin"
   ],
   "mixins": [
     "basic.mc118740.PlayerMixin",
