@@ -60,6 +60,8 @@
     "basic.mc93018.AnimalMixin",
     "basic.mc94054.WallClimberNavigationMixin",
     "errorhandler.CrashReportMixin",
-    "gameplay.mc8187.TreeFeatureMixin"
+    "gameplay.mc8187.TreeFeatureMixin",
+    "basic.mc297196.ServerChunkCacheMixin",
+    "basic.mc297196.ServerLevelMixin"
   ]
 }
