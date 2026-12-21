@@ -2,6 +2,7 @@
 # Please run `./gradlew generatePatchedTable` to update PATCHED.md based on this file
 # Try not to re-order this file (it sorts itself!), put additions at the end of each section - this helps with git conflicts
 
+patched 307012 client basic
 patched 577 client basic
 patched 4490 client basic
 patched 12062 client basic
