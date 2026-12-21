@@ -51,7 +51,8 @@
     "basic.mc61489.BookViewScreenMixin",
     "basic.mc79545.ExperienceBarMixin",
     "basic.mc90683.ClientPacketListenerMixin",
-    "gameplay.mc159163.ClientPacketListenerMixin"
+    "gameplay.mc159163.ClientPacketListenerMixin",
+    "basic.mc305207.GuiMixin"
   ],
   "mixins": [
     "basic.mc118740.PlayerMixin",
