@@ -36,7 +36,7 @@ patched 210318 client basic
 patched 211561 client basic
 patched 215531 client basic
 patched 217716 client basic
-patched 231097 client gameplay
+previous 231097 25w45a
 patched 237493 client basic
 patched 242809 client basic
 previous 259512 26.3-snapshot-8
@@ -103,7 +103,7 @@ patched 153010 server basic
 previous 44654 26.3-snapshot-8
 patched 264979 server basic
 patched 264285 server basic
-patched 131562 server basic
+previous 131562 25w41a
 patched 133218 server basic
 patched 158900 server basic
 

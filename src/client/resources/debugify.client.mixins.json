@@ -28,7 +28,6 @@
     "basic.mc211561.FishingHookRendererMixin",
     "basic.mc215531.HudMixin",
     "basic.mc217716.LevelExtractorMixin",
-    "gameplay.mc231097.MultiPlayerGameModeMixin",
     "basic.mc237493.OptionsMixin",
     "basic.mc237493.TelemetryEventInstanceMixin",
     "basic.mc237493.TelemetryEventWidgetMixin",

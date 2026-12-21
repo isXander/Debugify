@@ -15,7 +15,6 @@
     "basic.mc121706.RangedBowAttackGoalMixin",
     "basic.mc121903.MinecraftCommandBlockMixin",
     "basic.mc123450.ItemFrameMixin",
-    "basic.mc131562.ServerGamePacketListenerImplMixin",
     "basic.mc132878.ArmorStandMixin",
     "basic.mc133218.ServerPlayerMixin",
     "basic.mc134110.ChestBlockMixin",
