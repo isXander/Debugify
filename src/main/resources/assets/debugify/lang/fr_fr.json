@@ -91,5 +91,7 @@
   "debugify.fix_explanation.mc-268617": "Met à jour le filtre RegEx pour inclure tous les emplacements de chemin valides. Cela permet d'utiliser des blocs de structure dans certains lanceurs, tels que Modrinth ou tout lanceur Flatpak sous Linux.",
   "debugify.fix_explanation.mc-272431": "Corrige la vitesse du dragon lors de ses déplacements vers les points de passage, lui permettant ainsi de rejoindre correctement sa destination au lieu de tourner en rond au-dessus de celle-ci.",
   "debugify.fix_effect.mc-272431": "Empêche d'éliminer le dragon en zéro ou un cycle, car il ne descendra plus lentement se poser sur la fontaine de l'End ni au-dessus des points de trajectoire.",
-  "debugify.fix_explanation.mc-297837": "Utilise uniquement la distance horizontale pour déterminer quel émetteur de point de passage employer ; en effet, pour les grandes distances, on a recours à la distance azimutale, qui estime l'angle de tangage à partir de l'angle par rapport à l'horizon."
+  "debugify.fix_explanation.mc-297837": "Utilise uniquement la distance horizontale pour déterminer quel émetteur de point de passage employer ; en effet, pour les grandes distances, on a recours à la distance azimutale, qui estime l'angle de tangage à partir de l'angle par rapport à l'horizon.",
+  "debugify.fix_effect.mc-297837": "Cela permet aux clients d’obtenir la position exacte des joueurs, même lorsqu’ils sont éloignés, mais uniquement sur le plan vertical.",
+  "debugify.fix_explanation.mc-299115": "La référence du propriétaire est convertie en entité lors de la déflexion. Cette conversion échoue si le propriétaire est hors ligne."
 }
